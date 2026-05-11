@@ -1,0 +1,9 @@
+fastapi
+python-dotenv
+sqlalchemy
+psycopg2-binary
+uvicorn
+pydantic
+
+.venv
+.env
